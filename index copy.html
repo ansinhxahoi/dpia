@@ -116,8 +116,8 @@
                             STRATEGIC VISION
                         </div>
                         <h1 class="text-3xl sm:text-4xl font-black text-neutral-900 tracking-tight leading-tight mb-6">
-                            Định Vị Giải Pháp Trung Tâm <br class="hidden lg:block" />
-                            <span class="text-transparent bg-clip-text bg-gradient-to-r from-violet-600 to-fuchsia-500 text-2xl sm:text-3xl font-extrabold block mt-2">Đánh Giá Tác Động Dữ Liệu Cá Nhân & TIA</span>
+                            Đánh Giá Tác Động <br class="hidden lg:block" />
+                            <span class="text-transparent bg-clip-text bg-gradient-to-r from-violet-600 to-fuchsia-500 text-2xl sm:text-3xl font-extrabold block mt-2">Dữ Liệu Cá Nhân DPIA & TIA</span>
                         </h1>
                         
                         <div class="mt-6 mb-8 grid grid-cols-2 gap-4 max-w-md mx-auto lg:mx-0 text-left">
@@ -1008,8 +1008,19 @@
                                 </div>
                             </div>
                             <div>
-                                <label class="block text-xs font-bold text-neutral-900 uppercase tracking-wider mb-2">Liên hệ Email</label>
+                                <label class="block text-xs font-bold text-neutral-900 uppercase tracking-wider mb-2">Liên hệ</label>
                                 <input type="email" name="email" required class="w-full bg-neutral-50 border border-neutral-200 rounded-xl px-4 py-3.5 text-sm text-neutral-900 focus:outline-none focus:ring-2 focus:ring-violet-500 focus:bg-white transition-all" placeholder="name@company.com">
+                            </div>
+
+                            <div class="flex items-start text-left bg-neutral-50 p-4 rounded-xl border border-neutral-200/60">
+                                <input type="checkbox" id="privacy-consent-checkbox" required class="mt-1 w-4 h-4 rounded border-neutral-300 text-violet-600 focus:ring-violet-500 flex-shrink-0 cursor-pointer">
+                                <label for="privacy-consent-checkbox" class="ml-3 text-[11px] text-neutral-500 font-medium leading-relaxed cursor-pointer select-none">
+                                    Tôi xác nhận đã đọc, thấu hiểu đầy đủ và chấp thuận toàn bộ các điều khoản thuộc 
+                                    <button type="button" id="btn-open-privacy-modal" class="text-violet-600 font-bold underline hover:text-fuchsia-500 transition-colors inline-block focus:outline-none">
+                                        Thông báo Xử lý Dữ liệu Cá nhân
+                                    </button> 
+                                    của PACIFIC trước khi tiến hành truyền tải thông tin yêu cầu tư vấn.
+                                </label>
                             </div>
                             
                             <button type="submit" class="w-full py-4 px-6 rounded-xl bg-gradient-to-r from-violet-600 to-fuchsia-500 text-sm font-bold text-white shadow-lg shadow-violet-500/20 hover:opacity-95 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-violet-500 transition-all text-center uppercase tracking-wider">
@@ -1019,46 +1030,95 @@
                     </div>
 
                 </div>
-
-                <div class="border-t border-neutral-200 pt-12 mt-12 text-xs text-neutral-400">
+                <!-- HẠ TẦNG CHÂN TRANG CHUẨN HÓA PHÁP LÝ DOANH NGHIỆP QUY MÔ LỚN -->
+                <div class="border-t border-neutral-200 pt-16 mt-16 text-xs text-neutral-400">
                     <div class="grid grid-cols-1 md:grid-cols-12 gap-8 items-start">
                         
-                        <div class="md:col-span-6 space-y-4">
+                        <!-- CỘT 1: ĐỊNH DANH PHÁP NHÂN & SỞ HỮU TRÍ TUỆ (6/12 SHARES) -->
+                        <div class="md:col-span-4 space-y-4">
                             <div class="text-base font-black text-neutral-900 tracking-tight">
                                 Công Ty Cổ Phần Viễn Thông Quốc Tế Thái Bình Dương <span class="text-transparent bg-clip-text bg-gradient-to-r from-violet-600 to-fuchsia-500">PACIFIC</span>
                             </div>
-                            <p class="leading-relaxed max-w-md">
-                                Toàn bộ phương pháp luận, cấu trúc hệ thống và thuật toán định lượng rủi ro $R = L \times I$ thuộc quyền sở hữu trí tuệ của Công Ty Cổ Phần Viễn Thông Quốc Tế Thái Bình Dương. Nghiêm cấm mọi hành vi sao chép hoặc trích dẫn khi chưa có văn bản phê duyệt chính thức.
+                            <div class="leading-relaxed text-neutral-500 space-y-1 font-normal">
+                                <p>Mã số doanh nghiệp: 0109096821</p>
+                                <p>Trụ sở chính: Số 132 Nguyễn Khánh Toàn, Phường Quan Hoa, Quận Cầu Giấy, Hà Nội</p>
+                                <p>Văn Phòng HCM: Số 21Bis Đường Hậu Giang, Phường 04, Quận Tân Bình, Tp. Hồ Chí Minh</p>
+                            </div>
+                            <p class="text-[11px] leading-relaxed italic text-neutral-400 border-l-2 border-neutral-200 pl-3">
+                                Toàn bộ phương pháp luận, cấu trúc hệ thống và thuật toán định lượng rủi ro thuộc quyền sở hữu trí tuệ của PACIFIC. Nghiêm cấm mọi hành vi sao chép hoặc trích dẫn khi chưa có văn bản phê duyệt chính thức.
                             </p>
                         </div>
 
-                        <div class="md:col-span-3 space-y-3">
-                            <div class="font-bold text-neutral-900 uppercase tracking-widest text-[10px]">Cơ sở tuân thủ</div>
-                            <ul class="space-y-1.5 font-medium">
+                        <!-- CỘT 2: KHUNG QUẢN TRỊ & TIÊU CHUẨN THAM CHIẾU (2/12 SHARES) -->
+                        <div class="md:col-span-2 space-y-3">
+                            <div class="font-bold text-neutral-900 uppercase tracking-widest text-[10px] border-b border-neutral-200 pb-2">
+                                Khung Tham Chiếu
+                            </div>
+                            <ul class="space-y-1.5 font-medium text-neutral-600">
                                 <li>Luật số 91/2025/QH15</li>
                                 <li>Nghị định số 356/2025/NĐ-CP</li>
-                                <li>Khung tiêu chuẩn ISO/IEC 27701</li>
+                                <li>Tiêu chuẩn ISO/IEC 27701</li>
+                                <li>Tiêu chuẩn ISO/IEC 27001</li>
                             </ul>
                         </div>
 
+                        <!-- CỘT 3: HỆ THỐNG PHÁP LÝ & QUYỀN RIÊNG TƯ (3/12 SHARES) -->
                         <div class="md:col-span-3 space-y-3">
-                            <div class="font-bold text-neutral-900 uppercase tracking-widest text-[10px]">Hệ thống pháp lý</div>
-                            <ul class="space-y-1.5 font-medium">
-                                <li><a href="#" class="hover:text-violet-600 transition-colors">Chính sách Bảo mật Dữ liệu</a></li>
-                                <li><a href="#" class="hover:text-violet-600 transition-colors">Điều khoản Sử dụng Nền tảng</a></li>
-                                <li>Mã định danh: <span class="font-mono text-neutral-600">PACIFIC-DPIA-2026</span></li>
+                            <div class="font-bold text-neutral-900 uppercase tracking-widest text-[10px] border-b border-neutral-200 pb-2">
+                                Pháp Lý
+                            </div>
+                            <ul class="space-y-2 font-medium text-neutral-600">
+                                <li>
+                                    <a href="#" id="link-trigger-privacy" class="hover:text-violet-600 transition-colors flex items-center">
+                                        <span class="w-1 h-1 rounded-full bg-violet-600 mr-2"></span>
+                                        Thông báo Xử lý Dữ liệu Cá nhân
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#" id="link-trigger-web-privacy" class="hover:text-violet-600 transition-colors flex items-center">
+                                        <span class="w-1 h-1 rounded-full bg-neutral-400 mr-2"></span>
+                                        Chính sách Bảo mật Website
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#" id="link-trigger-cookie" class="hover:text-violet-600 transition-colors flex items-center">
+                                        <span class="w-1 h-1 rounded-full bg-neutral-400 mr-2"></span>
+                                        Chính sách Quản trị Cookie
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#" id="link-trigger-dsr" class="hover:text-violet-600 transition-colors flex items-center">
+                                        <span class="w-1 h-1 rounded-full bg-fuchsia-500 mr-2"></span>
+                                        Cơ chế Thực thi Quyền Chủ thể (DSR)
+                                    </a>
+                                </li>
                             </ul>
+                        </div>
+
+                        <!-- CỘT 4: THÔNG TIN VẬN HÀNH AN NINH (3/12 SHARES) -->
+                        <div class="md:col-span-3 space-y-3">
+                            <div class="font-bold text-neutral-900 uppercase tracking-widest text-[10px] border-b border-neutral-200 pb-2">
+                                TUÂN THỦ & LIÊN HỆ
+                            </div>
+                            <div class="space-y-2 font-normal text-neutral-600">
+                                <div><span class="font-semibold text-neutral-800">Ban Kiểm soát Tuân thủ PACIFIC</span></div>
+                                <div>Email: <a href="mailto:dpo@pacific.vn" class="font-mono text-neutral-800 hover:text-violet-600 underline font-semibold">dpo@pacific.vn</a></div>
+                                <div class="pt-1">
+                                    <span class="text-[10px] font-mono text-neutral-500 bg-neutral-100 border border-neutral-200 px-2 py-1 rounded block w-full text-center uppercase font-bold tracking-wider">
+                                        ID: PACIFIC-DPIA-2026
+                                    </span>
+                                </div>
+                            </div>
                         </div>
 
                     </div>
 
+                    <!-- PHÂN LỚP BẢN QUYỀN TOÀN CỤC -->
                     <div class="border-t border-neutral-200/60 mt-12 pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-[10px] font-mono">
                         <div>&copy; 2026 Công Ty Cổ Phần Viễn Thông Quốc Tế Thái Bình Dương. All rights reserved.</div>
                         <div class="text-neutral-300">Framework Architecture Version 1.6</div>
                     </div>
                 </div>
-
-            </div>
         </section>
 
         <div id="scope-document-modal" class="hidden fixed inset-0 z-[100] overflow-y-auto" aria-labelledby="modal-title" role="dialog" aria-modal="true">
@@ -1188,8 +1248,200 @@
                 </div>
             </div>
         </div>
-    </main>
+        <!-- ========================================================================= -->
+        <!-- [BỔ SUNG KHỐI 03]: POPUP THÔNG BÁO XỬ LÝ DLCN     -->
+        <!-- ========================================================================= -->
+        <div id="privacy-notice-modal" class="hidden fixed inset-0 z-[100] overflow-y-auto" aria-labelledby="modal-privacy-title" role="dialog" aria-modal="true">
+            <div class="flex items-center justify-center min-h-screen pt-4 px-4 pb-20 text-center sm:block sm:p-0">
+                
+                <div id="privacy-modal-backdrop" class="fixed inset-0 bg-neutral-900/80 backdrop-blur-sm transition-opacity" aria-hidden="true"></div>
 
+                <span class="hidden sm:inline-block sm:align-middle sm:h-screen" aria-hidden="true">&#8203;</span>
+
+                <div class="inline-block align-bottom bg-white rounded-2xl text-left overflow-hidden shadow-2xl transform transition-all sm:my-8 sm:align-middle sm:max-w-3xl sm:w-full border border-neutral-200 relative">
+                    
+                    <div class="absolute top-0 right-0 pt-5 pr-6 z-20">
+                        <button type="button" id="btn-close-privacy-modal-top" class="bg-white rounded-md text-neutral-400 hover:text-neutral-500 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-violet-500 p-1">
+                            <span class="sr-only">Đóng</span>
+                            <svg class="h-6 w-6" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+                            </svg>
+                        </button>
+                    </div>
+
+                    <div class="bg-white px-6 pt-8 pb-6 sm:p-8 relative overflow-hidden">
+                        <div class="relative z-10">
+                            <div class="border-b border-neutral-200 pb-4 mb-6">
+                                <span class="text-xs font-bold text-violet-600 uppercase tracking-widest block mb-1">Tuân thủ quy phạm Điều 10 Luật số 91/2025/QH15</span>
+                                <h3 class="text-xl font-black text-neutral-900" id="modal-privacy-title">
+                                    Thông Báo Xử Lý Dữ Liệu Cá Nhân
+                                </h3>
+                            </div>
+
+                            <div class="max-h-96 overflow-y-auto border border-neutral-200 rounded-xl bg-neutral-50 p-5 text-xs text-neutral-600 space-y-4 leading-relaxed font-normal">
+                                <div>
+                                    <h4 class="font-bold text-neutral-900 mb-1 uppercase tracking-tight text-[11px]">1. Thực thể Kiểm soát và Xử lý dữ liệu</h4>
+                                    <p>Dữ liệu do quý khách hàng khai báo tại biểu mẫu này được kiểm soát và xử lý trực tiếp bởi Ban Kiểm soát Tuân thủ thuộc Công Ty Cổ Phần Viễn Thông Quốc Tế Thái Bình Dương (PACIFIC).</p>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-neutral-900 mb-1 uppercase tracking-tight text-[11px]">2. Phạm vi mục đích xử lý dữ liệu</h4>
+                                    <p>Toàn bộ thông tin thu thập bao gồm Định danh pháp nhân (Tên doanh nghiệp), Tọa độ liên hệ (Email), và Phạm vi hạ tầng kỹ thuật chỉ được áp dụng duy nhất cho các mục đích thiết lập luồng tư vấn, khảo sát sơ bộ năng lực và cung cấp hồ sơ mẫu.</p>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-neutral-900 mb-1 uppercase tracking-tight text-[11px]">3. Phương thức và Quy trình kiểm soát an ninh</h4>
+                                    <p>Dữ liệu đầu vào từ biểu mẫu được mã hóa theo giao thức TLS 1.3 trong quá trình truyền tải và lưu trữ cô lập trên phân vùng máy chủ an toàn. PACIFIC cam kết không chia sẻ, chuyển giao hoặc cung cấp thông tin này cho bất kỳ bên thứ ba nào khi chưa có sự đồng ý bằng văn bản.</p>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-neutral-900 mb-1 uppercase tracking-tight text-[11px]">4. Thời hạn lưu trữ cấu trúc dữ liệu</h4>
+                                    <p>Thông tin khai báo được lưu trữ trong thời gian vận hành luồng tư vấn nghiệp vụ hoặc cho đến khi mục đích xử lý dữ liệu đã hoàn thành. Dữ liệu sẽ được tiến hành xóa hủy hoàn toàn theo yêu cầu của chủ thể.</p>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-neutral-900 mb-1 uppercase tracking-tight text-[11px]">5. Quyền của chủ thể dữ liệu (DSR)</h4>
+                                    <p>Quý khách có toàn quyền yêu cầu kiểm tra, hiệu chính, hạn chế xử lý hoặc cưỡng chế xóa bỏ thông tin cá nhân đã khai báo qua địa chỉ hộp thư điện tử: <span class="font-mono text-neutral-900 font-bold">dpo@pacific.vn</span>.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-neutral-50 px-6 py-4 sm:px-8 sm:flex sm:flex-row-reverse border-t border-neutral-200">
+                        <button type="button" id="btn-close-privacy-modal-bottom" class="w-full inline-flex justify-center rounded-lg border border-transparent shadow-sm px-5 py-2.5 bg-gradient-to-r from-violet-600 to-fuchsia-500 text-sm font-bold text-white hover:opacity-90 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-violet-500 sm:ml-3 sm:w-auto transition-all duration-300">
+                            Tôi đã hiểu & Xác nhận
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- ========================================================================= -->
+        <!-- [BỔ SUNG KHỐI 04]: POPUP CHÍNH SÁCH BẢO MẬT WEBSITE (WEB PRIVACY POLICY)   -->
+        <!-- ========================================================================= -->
+        <div id="website-privacy-modal" class="hidden fixed inset-0 z-[100] overflow-y-auto" aria-labelledby="modal-web-privacy-title" role="dialog" aria-modal="true">
+            <div class="flex items-center justify-center min-h-screen pt-4 px-4 pb-20 text-center sm:block sm:p-0">
+                <div id="web-privacy-modal-backdrop" class="fixed inset-0 bg-neutral-900/80 backdrop-blur-sm transition-opacity" aria-hidden="true"></div>
+                <span class="hidden sm:inline-block sm:align-middle sm:h-screen" aria-hidden="true">&#8203;</span>
+                
+                <div class="inline-block align-bottom bg-white rounded-2xl text-left overflow-hidden shadow-2xl transform transition-all sm:my-8 sm:align-middle sm:max-w-3xl sm:w-full border border-neutral-200 relative">
+                    <div class="absolute top-0 right-0 pt-5 pr-6 z-20">
+                        <button type="button" id="btn-close-web-privacy-top" class="bg-white rounded-md text-neutral-400 hover:text-neutral-500 p-1 focus:outline-none">
+                            <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" /></svg>
+                        </button>
+                    </div>
+
+                    <div class="bg-white px-6 pt-8 pb-6 sm:p-8 relative overflow-hidden">
+                        <div class="relative z-10">
+                            <div class="border-b border-neutral-200 pb-4 mb-6">
+                                <span class="text-xs font-bold text-violet-600 uppercase tracking-widest block mb-1">Quy trình Quản trị hạ tầng số</span>
+                                <h3 class="text-xl font-black text-neutral-900" id="modal-web-privacy-title">Chính Sách Bảo Mật Website</h3>
+                            </div>
+                            <div class="max-h-96 overflow-y-auto border border-neutral-200 rounded-xl bg-neutral-50 p-5 text-xs text-neutral-600 space-y-4 leading-relaxed font-normal">
+                                <div>
+                                    <h4 class="font-bold text-neutral-900 mb-1 uppercase text-[11px]">1. Thu thập dữ liệu kỹ thuật tự động</h4>
+                                    <p>Khi truy cập hệ thống Landing Page tĩnh của PACIFIC, máy chủ hạ tầng đám mây sẽ tự động ghi nhận một số thông tin kỹ thuật không định danh bao gồm: Địa chỉ IP, loại trình duyệt, hệ điều hành và thời gian tương tác. Mục đích lưu trữ nhằm tối ưu hóa tốc độ tải trang và ngăn chặn các cuộc tấn công từ chối dịch vụ (DDoS).</p>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-neutral-900 mb-1 uppercase text-[11px]">2. Bảo mật kịch bản biểu mẫu liên hệ</h4>
+                                    <p>Mọi thông tin doanh nghiệp nạp vào hệ thống biểu mẫu tạo yêu cầu tư vấn đều được mã hóa bằng giao thức HTTPS (TLS 1.3) trước khi truyền tải, triệt tiêu nguy cơ đánh cắp dữ liệu trên đường truyền (MitM Attack).</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="bg-neutral-50 px-6 py-4 sm:px-8 sm:flex sm:flex-row-reverse border-t border-neutral-200">
+                        <button type="button" id="btn-close-web-privacy-bottom" class="w-full inline-flex justify-center rounded-lg border border-transparent shadow-sm px-5 py-2.5 bg-gradient-to-r from-violet-600 to-fuchsia-500 text-sm font-bold text-white hover:opacity-90 sm:ml-3 sm:w-auto transition-all duration-300">Đóng văn bản</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ========================================================================= -->
+        <!-- [BỔ SUNG KHỐI 05]: POPUP CHÍNH SÁCH QUẢN TRỊ COOKIE (COOKIE POLICY)       -->
+        <!-- ========================================================================= -->
+        <div id="cookie-policy-modal" class="hidden fixed inset-0 z-[100] overflow-y-auto" aria-labelledby="modal-cookie-title" role="dialog" aria-modal="true">
+            <div class="flex items-center justify-center min-h-screen pt-4 px-4 pb-20 text-center sm:block sm:p-0">
+                <div id="cookie-modal-backdrop" class="fixed inset-0 bg-neutral-900/80 backdrop-blur-sm transition-opacity" aria-hidden="true"></div>
+                <span class="hidden sm:inline-block sm:align-middle sm:h-screen" aria-hidden="true">&#8203;</span>
+                
+                <div class="inline-block align-bottom bg-white rounded-2xl text-left overflow-hidden shadow-2xl transform transition-all sm:my-8 sm:align-middle sm:max-w-3xl sm:w-full border border-neutral-200 relative">
+                    <div class="absolute top-0 right-0 pt-5 pr-6 z-20">
+                        <button type="button" id="btn-close-cookie-top" class="bg-white rounded-md text-neutral-400 hover:text-neutral-500 p-1 focus:outline-none">
+                            <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" /></svg>
+                        </button>
+                    </div>
+
+                    <div class="bg-white px-6 pt-8 pb-6 sm:p-8 relative overflow-hidden">
+                        <div class="relative z-10">
+                            <div class="border-b border-neutral-200 pb-4 mb-6">
+                                <span class="text-xs font-bold text-violet-600 uppercase tracking-widest block mb-1">Cơ chế lưu trữ tệp tin dữ liệu nhỏ</span>
+                                <h3 class="text-xl font-black text-neutral-900" id="modal-cookie-title">Chính Sách Quản Trị Cookie</h3>
+                            </div>
+                            <div class="max-h-96 overflow-y-auto border border-neutral-200 rounded-xl bg-neutral-50 p-5 text-xs text-neutral-600 space-y-4 leading-relaxed font-normal">
+                                <div>
+                                    <h4 class="font-bold text-neutral-900 mb-1 uppercase text-[11px]">1. Định nghĩa và Phân loại Cookie áp dụng</h4>
+                                    <p>Website sử dụng Cookie thiết yếu để duy trì trạng thái vận hành của các tính năng động (như việc ghi nhận trạng thái đóng/mở của chính các cửa sổ Modal này). Hệ thống hoàn toàn không tích hợp các cookie theo dõi quảng cáo từ bên thứ ba nhằm bảo đảm quyền riêng tư tuyệt đối cho khách hàng truy cập.</p>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-neutral-900 mb-1 uppercase text-[11px]">2. Quyền cấu hình và Từ chối của người dùng</h4>
+                                    <p>Quý khách hàng có toàn quyền cấu hình, chặn hoặc xóa bỏ cookie thông qua cài đặt trực tiếp trên trình duyệt cá nhân (Chrome, Safari, Edge). Tuy nhiên, việc vô hiệu hóa cookie thiết yếu có thể ảnh hưởng đến khả năng tương tác hiển thị một số cấu phần hình học trên giao diện.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="bg-neutral-50 px-6 py-4 sm:px-8 sm:flex sm:flex-row-reverse border-t border-neutral-200">
+                        <button type="button" id="btn-close-cookie-bottom" class="w-full inline-flex justify-center rounded-lg border border-transparent shadow-sm px-5 py-2.5 bg-gradient-to-r from-violet-600 to-fuchsia-500 text-sm font-bold text-white hover:opacity-90 sm:ml-3 sm:w-auto transition-all duration-300">Đóng văn bản</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ========================================================================= -->
+        <!-- [BỔ SUNG KHỐI 06]: POPUP CƠ CHẾ THỰC THI QUYỀN CHỦ THỂ (DSR MECHANISM)     -->
+        <!-- ========================================================================= -->
+        <div id="dsr-mechanism-modal" class="hidden fixed inset-0 z-[100] overflow-y-auto" aria-labelledby="modal-dsr-title" role="dialog" aria-modal="true">
+            <div class="flex items-center justify-center min-h-screen pt-4 px-4 pb-20 text-center sm:block sm:p-0">
+                <div id="dsr-modal-backdrop" class="fixed inset-0 bg-neutral-900/80 backdrop-blur-sm transition-opacity" aria-hidden="true"></div>
+                <span class="hidden sm:inline-block sm:align-middle sm:h-screen" aria-hidden="true">&#8203;</span>
+                
+                <div class="inline-block align-bottom bg-white rounded-2xl text-left overflow-hidden shadow-2xl transform transition-all sm:my-8 sm:align-middle sm:max-w-5xl sm:w-full border border-neutral-200 relative">
+                    <div class="absolute top-0 right-0 pt-5 pr-6 z-20">
+                        <button type="button" id="btn-close-dsr-top" class="bg-white rounded-md text-neutral-400 hover:text-neutral-500 p-1 focus:outline-none">
+                            <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" /></svg>
+                        </button>
+                    </div>
+
+                    <div class="bg-white px-6 pt-6 pb-4 sm:p-8 relative overflow-hidden">
+                        <div class="relative z-10">
+                            <div class="border-b border-neutral-200 pb-4 mb-6">
+                                <span class="text-xs font-bold text-fuchsia-600 uppercase tracking-widest block mb-1">Data Subject Rights Workflow</span>
+                                <h3 class="text-2xl font-black text-neutral-900" id="modal-dsr-title">Cơ Chế Thực Thi Quyền Chủ Thể Dữ Liệu</h3>
+                            </div>
+                            
+                            <p class="text-xs text-neutral-500 mb-4 font-normal">PACIFIC thiết lập quy trình tiếp nhận và xử lý các yêu cầu liên quan đến quyền kiểm soát dữ liệu riêng tư theo sơ đồ vận hành chuẩn (SOP) dưới đây:</p>
+
+                            <div class="grid grid-cols-1 md:grid-cols-3 gap-4 text-xs font-normal">
+                                <div class="bg-neutral-50 border border-neutral-200 p-4 rounded-xl">
+                                    <div class="w-6 h-6 rounded-full bg-violet-600 text-white flex items-center justify-center font-bold mb-2">1</div>
+                                    <h4 class="font-bold text-neutral-900 mb-1">Bước 1: Tiếp nhận yêu cầu</h4>
+                                    <p class="text-neutral-500 text-[11px]">Chủ thể gửi email yêu cầu về đầu mối <span class="font-mono font-bold text-neutral-700">dpo@pacific.vn</span>, làm rõ quyền cần thực thi (Xóa thông tin, rút lại sự đồng ý).</p>
+                                </div>
+                                <div class="bg-neutral-50 border border-neutral-200 p-4 rounded-xl">
+                                    <div class="w-6 h-6 rounded-full bg-violet-600 text-white flex items-center justify-center font-bold mb-2">2</div>
+                                    <h4 class="font-bold text-neutral-900 mb-1">Bước 2: Xác thực & Thẩm định</h4>
+                                    <p class="text-neutral-500 text-[11px]">Ban Chỉ đạo chuyên trách tiến hành đối soát, xác thực định danh email để bảo đảm yêu cầu phát sinh từ đúng chủ thể hợp pháp trong vòng 72 giờ.</p>
+                                </div>
+                                <div class="bg-neutral-50 border border-neutral-200 p-4 rounded-xl">
+                                    <div class="w-6 h-6 rounded-full bg-fuchsia-500 text-white flex items-center justify-center font-bold mb-2">3</div>
+                                    <h4 class="font-bold text-neutral-900 mb-1">Bước 3: Thực thi phản hồi</h4>
+                                    <p class="text-neutral-500 text-[11px]">Hệ thống tiến hành xử lý kỹ thuật cô lập hoặc xóa hủy hoàn toàn dữ liệu. Kết quả được văn bản hóa và phản hồi chủ thể không quá 15 ngày làm việc.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="bg-neutral-50 px-6 py-4 sm:px-8 sm:flex sm:flex-row-reverse border-t border-neutral-200">
+                        <button type="button" id="btn-close-dsr-bottom" class="w-full inline-flex justify-center rounded-lg border border-transparent shadow-sm px-5 py-2.5 bg-gradient-to-r from-violet-600 to-fuchsia-500 text-sm font-bold text-white hover:opacity-90 sm:ml-3 sm:w-auto transition-all duration-300">Đóng giao trình quyền</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+    
     <script>
         document.addEventListener('DOMContentLoaded', () => {
             
@@ -1447,7 +1699,7 @@
                 animateTrust(); // Kích hoạt trục chạy nền của Trust
             }
 
-            // GIAO THỨC TRUYỀN TẢI DỮ LIỆU HTTPS POST API (SCOPE 10 LEAD FORM)
+            // 7.GIAO THỨC TRUYỀN TẢI DỮ LIỆU HTTPS POST API (SCOPE 10 LEAD FORM)
             const pacificForm = document.getElementById('pacific-lead-form');
 
             if (pacificForm) {
@@ -1510,6 +1762,112 @@
                     }
                 });
             }
+            // =========================================================================
+            // 8. NGHIỆP VỤ KIỂM SOÁT CỬA SỔ THÔNG BÁO XỬ LÝ DỮ LIỆU CÁ NHÂN (PRIVACY MODAL LOGIC)
+            // =========================================================================
+            const btnOpenPrivacyModal = document.getElementById('btn-open-privacy-modal');
+            const privacyModal = document.getElementById('privacy-notice-modal');
+            const btnClosePrivacyModalTop = document.getElementById('btn-close-privacy-modal-top');
+            const btnClosePrivacyModalBottom = document.getElementById('btn-close-privacy-modal-bottom');
+            const privacyModalBackdrop = document.getElementById('privacy-modal-backdrop');
+
+            if (btnOpenPrivacyModal && privacyModal) {
+                // Khởi chạy giao thức mở hộp hội thoại và phong tỏa cuộn nền tĩnh
+                const openPrivacyModal = () => {
+                    privacyModal.classList.remove('hidden');
+                    document.body.style.overflow = 'hidden';
+                };
+
+                // Thu hồi hộp hội thoại và giải phóng trạng thái cuộn trang
+                const closePrivacyModal = () => {
+                    privacyModal.classList.add('hidden');
+                    document.body.style.overflow = 'auto';
+                };
+
+                // Nạp hệ thống lắng nghe sự kiện tương tác vật lý (Event Observers)
+                btnOpenPrivacyModal.addEventListener('click', openPrivacyModal);
+                btnClosePrivacyModalTop.addEventListener('click', closePrivacyModal);
+                btnClosePrivacyModalBottom.addEventListener('click', closePrivacyModal);
+                privacyModalBackdrop.addEventListener('click', closePrivacyModal);
+
+                // Giao thức đóng cửa sổ khẩn cấp thông qua phím điều hướng hệ thống (Escape Key)
+                document.addEventListener('keydown', (e) => {
+                    if (e.key === 'Escape' && !privacyModal.classList.contains('hidden')) {
+                        closePrivacyModal();
+                    }
+                });
+            }
+            // =========================================================================
+            // 8. HỆ THỐNG ĐIỀU PHỐI ĐÓNG/MỞ MODAL PHÁP LÝ TÍCH HỢP (UNIFIED MODAL SYSTEM)
+            // =========================================================================
+            // Cấu hình bản đồ ánh xạ phần tử tương tác (Triggers và Modals)
+            const modalRegistry = [
+                {
+                    trigger: document.getElementById('btn-open-privacy-modal'),
+                    modal: document.getElementById('privacy-notice-modal'),
+                    closeButtons: [document.getElementById('btn-close-privacy-modal-top'), document.getElementById('btn-close-privacy-modal-bottom')],
+                    backdrop: document.getElementById('privacy-modal-backdrop')
+                },
+                {
+                    trigger: document.getElementById('link-trigger-privacy'), // Kích hoạt từ chân trang
+                    modal: document.getElementById('privacy-notice-modal'),
+                    closeButtons: [document.getElementById('btn-close-privacy-modal-top'), document.getElementById('btn-close-privacy-modal-bottom')],
+                    backdrop: document.getElementById('privacy-modal-backdrop')
+                },
+                {
+                    trigger: document.getElementById('link-trigger-web-privacy'),
+                    modal: document.getElementById('website-privacy-modal'),
+                    closeButtons: [document.getElementById('btn-close-web-privacy-top'), document.getElementById('btn-close-web-privacy-bottom')],
+                    backdrop: document.getElementById('web-privacy-modal-backdrop')
+                },
+                {
+                    trigger: document.getElementById('link-trigger-cookie'),
+                    modal: document.getElementById('cookie-policy-modal'),
+                    closeButtons: [document.getElementById('btn-close-cookie-top'), document.getElementById('btn-close-cookie-bottom')],
+                    backdrop: document.getElementById('cookie-modal-backdrop')
+                },
+                {
+                    trigger: document.getElementById('link-trigger-dsr'),
+                    modal: document.getElementById('dsr-mechanism-modal'),
+                    closeButtons: [document.getElementById('btn-close-dsr-top'), document.getElementById('btn-close-dsr-bottom')],
+                    backdrop: document.getElementById('dsr-modal-backdrop')
+                }
+            ];
+
+            // Vòng lặp nạp bộ lắng nghe sự kiện tự động (Automated Event Registration)
+            modalRegistry.forEach(registry => {
+                if (registry.trigger && registry.modal) {
+                    // Hàm thực thi mở Popup và phong tỏa hành vi cuộn nền
+                    const openHandler = (e) => {
+                        e.preventDefault();
+                        registry.modal.classList.remove('hidden');
+                        document.body.style.overflow = 'hidden';
+                    };
+
+                    // Hàm thực thi đóng Popup và giải phóng trạng thái cuộn nền
+                    const closeHandler = () => {
+                        registry.modal.classList.add('hidden');
+                        document.body.style.overflow = 'auto';
+                    };
+
+                    registry.trigger.addEventListener('click', openHandler);
+                    
+                    if (registry.backdrop) {
+                        registry.backdrop.addEventListener('click', closeHandler);
+                    }
+
+                    registry.closeButtons.forEach(btn => {
+                        if (btn) btn.addEventListener('click', closeHandler);
+                    });
+
+                    // Đóng khẩn cấp qua phím Escape hệ thống
+                    document.addEventListener('keydown', (e) => {
+                        if (e.key === 'Escape' && !registry.modal.classList.contains('hidden')) {
+                            closeHandler();
+                        }
+                    });
+                }
+            });
         });
     </script>
 </body>
